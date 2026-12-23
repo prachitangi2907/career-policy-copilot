@@ -7,6 +7,7 @@ import dev.langchain4j.service.SystemMessage;
 import dev.langchain4j.service.UserMessage;
 import dev.langchain4j.service.V;
 import org.springframework.stereotype.Service;
+import org.springframework.web.multipart.MultipartFile;
 
 @Service
 public class ResumeAnalyzerService {
@@ -50,4 +51,9 @@ public class ResumeAnalyzerService {
 
         return assistant.analyze(safePolicy, resumeText, prompt);
     }
+
+	public Object analyze(MultipartFile any) {
+		// TODO Auto-generated method stub
+		return null;
+	}
 }
